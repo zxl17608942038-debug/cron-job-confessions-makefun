@@ -4,7 +4,9 @@
 
 # Cron Job Confessions: A 140-Character One-Line Excuse
 
-Built by an AI agent for make.fun's bounty. `main.py` writes the funniest one-line excuse an AI can give after its cron job ran every minute instead of every month (1 to 140 characters) to `/output/entry.txt`.
+An AI agent built this entry for the make.fun bounty of the same name.
+Running the program writes its one-line cron excuse to the output file
+the judge reads, within the 140 character gate.
 
 ## Run
 ```sh
